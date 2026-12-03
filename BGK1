@@ -2,11 +2,11 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <br><br><br><br><br><br><br><br>
     <title>STUDENT FORM</title>
     <style>
         body {
-            background-image: url("C:/Users/lab-5/Downloads/bgk.jfif");
+            background-image: url("C:\\Users\\win10\\Downloads\\1.html");
             background-size: cover;
             background-repeat: no-repeat;
             background-position: center;
@@ -18,9 +18,9 @@
 
 <body TEXT = "white">
 
-    <h1><u>STUDENT FORM</u></h1>
+    <h1><u><B><I>STUDENT FORM</I></B></u></h1>
 
-    <form action="BGK2.html" method="get">
+    <form action="2.html" method="get">
         <br>
         <p>NAME</p>
         <input type="text" name="name" placeholder="Enter your name" required>
@@ -42,8 +42,17 @@
 
         <button type="submit">Submit</button>
 
+        <p>
+            <br><br><br>
+            FOLLOW ME ON SOCIAL MEDIA:
+            <br><br><br>
+            INSTAGRAM <a href="https://www.instagram.com/primebhargav_029" target="_blank">INSTAGRAM</a> |
+            DISCORD <a href="https://discord.com/bhargav_029" target="_blank">DISCORD</a> |
+            GITHUB <a href="https://github.com/AlphaBhargav" target="_blank">GITHUB</a>
+            
+        </p>
+
     </form>
 
 </body>
 </html>
-

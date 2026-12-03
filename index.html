@@ -1,1 +1,115 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe - Gaming Arena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <!-- Header -->
+        <header>
+            <div class="logo">✦ GAME ARENA</div>
+            <p class="tagline">THE ULTIMATE TIC TAC TOE</p>
+        </header>
+
+        <!-- Title -->
+        <section class="title-section">
+            <h1>TIC <span>TAC</span> TOE</h1>
+            <p>Challenge your friend. Claim victory.</p>
+        </section>
+
+
+        <!-- GAME MODE SELECTOR -->
+
+        <div class="mode-selector">
+            <button id="twoPlayerBtn" class="mode-btn active">
+             👥 2 PLAYERS
+              </button>
+
+             <button id="computerBtn" class="mode-btn">
+             🤖 VS COMPUTER
+            </button>
+        </div>
+  
+
+        <!-- Scoreboard -->
+        <section class="scoreboard">
+
+            <div class="score-card x-card">
+                <span class="player-symbol">X</span>
+                <p>PLAYER X</p>
+                <h2 id="scoreX">0</h2>
+            </div>
+
+            <div class="score-card draw-card">
+                <span>🤝</span>
+                <p>DRAWS</p>
+                <h2 id="scoreDraw">0</h2>
+            </div>
+
+            <div class="score-card o-card">
+                <span class="player-symbol">O</span>
+                <p>PLAYER O</p>
+                <h2 id="scoreO">0</h2>
+            </div>
+
+        </section>
+
+        <!-- Game Status -->
+        <div class="status-box">
+            <span class="status-dot"></span>
+            <p id="status">PLAYER X'S TURN</p>
+        </div>
+
+        <!-- Game Board -->
+        <section class="game-board" id="board">
+
+            <button class="cell" data-index="0" aria-label="Cell 1"></button>
+            <button class="cell" data-index="1" aria-label="Cell 2"></button>
+            <button class="cell" data-index="2" aria-label="Cell 3"></button>
+
+            <button class="cell" data-index="3" aria-label="Cell 4"></button>
+            <button class="cell" data-index="4" aria-label="Cell 5"></button>
+            <button class="cell" data-index="5" aria-label="Cell 6"></button>
+
+            <button class="cell" data-index="6" aria-label="Cell 7"></button>
+            <button class="cell" data-index="7" aria-label="Cell 8"></button>
+            <button class="cell" data-index="8" aria-label="Cell 9"></button>
+
+        </section>
+
+        <!-- Controls -->
+        <section class="controls">
+            <button id="restartBtn" class="restart-btn">
+                ↻ RESTART ROUND
+            </button>
+
+            <button id="resetBtn" class="reset-btn">
+                RESET SCORES
+            </button>
+        </section>
+
+        <!-- Instructions -->
+        <div class="instructions">
+            <h3>HOW TO PLAY</h3>
+            <p>Player X starts first. Take turns selecting an empty box.</p>
+            <p>Get 3 symbols in a row, column or diagonal to win!</p>
+            <p class="keyboard-help">Keyboard: Press 1–9 to select a cell.</p>
+        </div>
+
+        <footer>
+            <p>© 2026 GAME ARENA | BUILT WITH ❤️</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+

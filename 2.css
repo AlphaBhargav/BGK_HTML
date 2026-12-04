@@ -1,1 +1,21 @@
-
+.card {
+    background-color: #171f2e;
+    padding: 20px;
+    border: 1px solid #00bfa5;
+    border-radius: 20px;
+    margin-bottom: 30px;
+}
+h1{
+    color: #00bfa5;
+    text-align: center;
+    gap: 20px;
+}
+a{
+    color: #fcfdfd;
+    text-decoration: none;
+    gap: 20px;
+}
+a:hover{
+    color: #00bfa5;
+    text-decoration: underline;
+}

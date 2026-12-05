@@ -1,1 +1,769 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rust Programming Tutorial | LANGUAGE LEARNER</title>
+    <link rel="stylesheet" href="2.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <h2 class="logo">LANGUAGE<span> LEARNER</span></h2>
+    <div class="nav-links">
+        <a href="1.html">HOME</a>
+        <a href="languages.html">PROGRAMMING LANGUAGES</a>
+    </div>
+</nav>
+
+<main class="tutorial-content">
+
+    <h1>RUST PROGRAMMING TUTORIAL</h1>
+    <p>
+        Welcome to the Rust programming tutorial! Learn Rust from
+        beginner to advanced level with simple explanations and
+        practical coding examples.
+    </p>
+
+    <div class="tutorial-section">
+        <h2>1. Introduction to Rust</h2>
+        <p>
+            Rust is a modern systems programming language focused on
+            performance, reliability, and memory safety. It was originally
+            developed by Mozilla Research and is now maintained by the
+            Rust community.
+        </p>
+        <p>
+            Rust is commonly used for systems programming, command-line
+            applications, web services, and embedded software.
+        </p>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>2. Features of Rust</h2>
+        <ul>
+            <li>Memory safety without a garbage collector.</li>
+            <li>High performance.</li>
+            <li>Ownership and borrowing system.</li>
+            <li>Strong static typing.</li>
+            <li>Safe concurrency support.</li>
+            <li>Pattern matching.</li>
+            <li>Modern development tools.</li>
+        </ul>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>3. Applications of Rust</h2>
+        <ul>
+            <li>Systems programming.</li>
+            <li>Operating system development.</li>
+            <li>Command-line applications.</li>
+            <li>Web servers and backend services.</li>
+            <li>Game development.</li>
+            <li>Embedded systems.</li>
+            <li>Networking software.</li>
+        </ul>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>4. Installing Rust</h2>
+        <p>
+            Rust can be installed using the official rustup installer.
+        </p>
+        <p>Official website: https://www.rust-lang.org/</p>
+        <p>After installation, check the compiler version:</p>
+        <pre><code>rustc --version</code></pre>
+        <p>Check the Cargo version:</p>
+        <pre><code>cargo --version</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>5. First Rust Program</h2>
+        <p>Create a file named <code>main.rs</code>.</p>
+        <pre><code>fn main() {
+    println!("Hello, World!");
+}</code></pre>
+        <p><b>Explanation:</b></p>
+        <ul>
+            <li><code>fn</code> defines a function.</li>
+            <li><code>main()</code> is the entry point.</li>
+            <li><code>println!</code> is a macro that displays output.</li>
+        </ul>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>6. Variables in Rust</h2>
+        <p>Variables store data values.</p>
+        <pre><code>fn main() {
+    let name = "Student";
+    let age = 16;
+
+    println!("{}", name);
+    println!("{}", age);
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>7. Mutable Variables</h2>
+        <p>Rust variables are immutable by default. Use mut to allow changes.</p>
+        <pre><code>fn main() {
+    let mut age = 16;
+
+    println!("{}", age);
+
+    age = 17;
+
+    println!("{}", age);
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>8. Constants in Rust</h2>
+        <p>Constants use the const keyword and cannot be changed.</p>
+        <pre><code>fn main() {
+    const PI: f64 = 3.14;
+    const MAX_SCORE: u32 = 100;
+
+    println!("{}", PI);
+    println!("{}", MAX_SCORE);
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>9. Data Types in Rust</h2>
+        <ul>
+            <li><code>i32</code> - Signed integer.</li>
+            <li><code>u32</code> - Unsigned integer.</li>
+            <li><code>f32</code> - 32-bit floating-point number.</li>
+            <li><code>f64</code> - 64-bit floating-point number.</li>
+            <li><code>bool</code> - Boolean value.</li>
+            <li><code>char</code> - Unicode character.</li>
+            <li><code>&amp;str</code> - String slice.</li>
+            <li><code>String</code> - Owned, growable string.</li>
+        </ul>
+        <pre><code>fn main() {
+    let age: i32 = 16;
+    let price: f64 = 99.50;
+    let active: bool = true;
+    let letter: char = 'R';
+
+    println!("{}", age);
+    println!("{}", price);
+    println!("{}", active);
+    println!("{}", letter);
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>10. Output in Rust</h2>
+        <p>Rust uses println! and print! macros for output.</p>
+        <pre><code>fn main() {
+    println!("Hello Rust");
+    print!("Welcome ");
+    print!("Student");
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>11. Comments in Rust</h2>
+        <pre><code>// Single-line comment
+
+/*
+ Multi-line
+ comment
+*/
+
+fn main() {
+    println!("Learning Rust");
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>12. Operators in Rust</h2>
+        <ul>
+            <li>Arithmetic: +, -, *, /, %</li>
+            <li>Comparison: ==, !=, &lt;, &gt;, &lt;=, &gt;=</li>
+            <li>Logical: &amp;&amp;, ||, !</li>
+            <li>Assignment: =, +=, -=, *=, /=</li>
+        </ul>
+        <pre><code>fn main() {
+    let a = 10;
+    let b = 5;
+
+    println!("{}", a + b);
+    println!("{}", a - b);
+    println!("{}", a > b);
+    println!("{}", a == b);
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>13. If Statement</h2>
+        <pre><code>fn main() {
+    let age = 16;
+
+    if age >= 18 {
+        println!("Adult");
+    } else {
+        println!("Student");
+    }
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>14. Else If Statement</h2>
+        <pre><code>fn main() {
+    let marks = 85;
+
+    if marks >= 90 {
+        println!("Grade A");
+    } else if marks >= 75 {
+        println!("Grade B");
+    } else {
+        println!("Keep practicing");
+    }
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>15. If as an Expression</h2>
+        <p>In Rust, if can return a value.</p>
+        <pre><code>fn main() {
+    let age = 16;
+
+    let result = if age >= 18 {
+        "Adult"
+    } else {
+        "Student"
+    };
+
+    println!("{}", result);
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>16. Match Expression</h2>
+        <p>Match compares a value against different patterns.</p>
+        <pre><code>fn main() {
+    let day = 2;
+
+    match day {
+        1 => println!("Monday"),
+        2 => println!("Tuesday"),
+        3 => println!("Wednesday"),
+        _ => println!("Other day"),
+    }
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>17. For Loop</h2>
+        <pre><code>fn main() {
+    for i in 1..6 {
+        println!("{}", i);
+    }
+}</code></pre>
+        <p>The range 1..6 includes 1 but excludes 6.</p>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>18. While Loop</h2>
+        <pre><code>fn main() {
+    let mut i = 1;
+
+    while i <= 5 {
+        println!("{}", i);
+        i += 1;
+    }
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>19. Loop Keyword</h2>
+        <p>The loop keyword creates a loop that continues until stopped.</p>
+        <pre><code>fn main() {
+    let mut count = 1;
+
+    loop {
+        println!("{}", count);
+
+        if count == 5 {
+            break;
+        }
+
+        count += 1;
+    }
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>20. Break and Continue</h2>
+        <pre><code>fn main() {
+    for i in 1..6 {
+        if i == 3 {
+            continue;
+        }
+
+        if i == 5 {
+            break;
+        }
+
+        println!("{}", i);
+    }
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>21. Functions in Rust</h2>
+        <p>Functions are reusable blocks of code.</p>
+        <pre><code>fn greet() {
+    println!("Welcome to Rust!");
+}
+
+fn main() {
+    greet();
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>22. Function Parameters</h2>
+        <pre><code>fn greet(name: &str) {
+    println!("Hello {}", name);
+}
+
+fn main() {
+    greet("Student");
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>23. Return Values</h2>
+        <p>Functions return values using an expression or the return keyword.</p>
+        <pre><code>fn add(a: i32, b: i32) -> i32 {
+    a + b
+}
+
+fn main() {
+    let result = add(10, 20);
+    println!("{}", result);
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>24. Arrays in Rust</h2>
+        <p>Arrays have a fixed size and contain elements of the same type.</p>
+        <pre><code>fn main() {
+    let numbers = [10, 20, 30, 40, 50];
+
+    println!("{}", numbers[0]);
+    println!("{:?}", numbers);
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>25. Vectors in Rust</h2>
+        <p>Vectors are growable collections of values.</p>
+        <pre><code>fn main() {
+    let mut numbers = vec![10, 20, 30];
+
+    numbers.push(40);
+
+    println!("{:?}", numbers);
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>26. Strings in Rust</h2>
+        <p>Rust has string slices and owned String values.</p>
+        <pre><code>fn main() {
+    let name = String::from("Rust");
+
+    println!("{}", name);
+
+    let mut message = String::from("Hello");
+    message.push_str(" Student");
+
+    println!("{}", message);
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>27. Tuples in Rust</h2>
+        <p>Tuples group multiple values of different types.</p>
+        <pre><code>fn main() {
+    let student = ("Alex", 16, 90.5);
+
+    println!("{}", student.0);
+    println!("{}", student.1);
+    println!("{}", student.2);
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>28. Ownership in Rust</h2>
+        <p>
+            Ownership is Rust's system for managing memory safely.
+            Each value has an owner, and when that owner goes out
+            of scope, the value is dropped.
+        </p>
+        <pre><code>fn main() {
+    let name = String::from("Rust");
+
+    println!("{}", name);
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>29. Moving Ownership</h2>
+        <p>
+            Some values, such as String, are moved when assigned to
+            another variable.
+        </p>
+        <pre><code>fn main() {
+    let first = String::from("Hello");
+
+    let second = first;
+
+    println!("{}", second);
+
+    // first is no longer valid here
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>30. Borrowing in Rust</h2>
+        <p>
+            Borrowing lets a function use a value through a reference
+            without taking ownership.
+        </p>
+        <pre><code>fn display(text: &String) {
+    println!("{}", text);
+}
+
+fn main() {
+    let message = String::from("Hello Rust");
+
+    display(&message);
+
+    println!("{}", message);
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>31. Mutable References</h2>
+        <p>A mutable reference allows a value to be changed.</p>
+        <pre><code>fn change(value: &mut String) {
+    value.push_str(" World");
+}
+
+fn main() {
+    let mut message = String::from("Hello");
+
+    change(&mut message);
+
+    println!("{}", message);
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>32. Slices in Rust</h2>
+        <p>Slices provide a view into a collection without owning it.</p>
+        <pre><code>fn main() {
+    let numbers = [10, 20, 30, 40, 50];
+
+    let slice = &numbers[1..4];
+
+    println!("{:?}", slice);
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>33. Structures in Rust</h2>
+        <p>Structs group related data into one type.</p>
+        <pre><code>struct Student {
+    name: String,
+    age: u32,
+}
+
+fn main() {
+    let student = Student {
+        name: String::from("Alex"),
+        age: 16,
+    };
+
+    println!("{}", student.name);
+    println!("{}", student.age);
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>34. Methods in Rust</h2>
+        <p>Methods are functions associated with a type.</p>
+        <pre><code>struct Student {
+    name: String,
+}
+
+impl Student {
+    fn greet(&self) {
+        println!("Hello {}", self.name);
+    }
+}
+
+fn main() {
+    let student = Student {
+        name: String::from("Alex"),
+    };
+
+    student.greet();
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>35. Enumerations</h2>
+        <p>Enums define a type with a set of possible variants.</p>
+        <pre><code>enum Direction {
+    North,
+    South,
+    East,
+    West,
+}
+
+fn main() {
+    let direction = Direction::North;
+
+    match direction {
+        Direction::North => println!("North"),
+        Direction::South => println!("South"),
+        Direction::East => println!("East"),
+        Direction::West => println!("West"),
+    }
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>36. Option Enum</h2>
+        <p>Option represents a value that may or may not exist.</p>
+        <pre><code>fn main() {
+    let age: Option<i32> = Some(16);
+
+    match age {
+        Some(value) => println!("{}", value),
+        None => println!("No age available"),
+    }
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>37. Result Enum</h2>
+        <p>Result represents either success or failure.</p>
+        <pre><code>fn divide(a: i32, b: i32) -> Result<i32, String> {
+    if b == 0 {
+        return Err(String::from("Cannot divide by zero"));
+    }
+
+    Ok(a / b)
+}
+
+fn main() {
+    match divide(10, 2) {
+        Ok(value) => println!("{}", value),
+        Err(error) => println!("{}", error),
+    }
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>38. Pattern Matching</h2>
+        <p>Pattern matching checks values against different patterns.</p>
+        <pre><code>fn main() {
+    let number = 10;
+
+    match number {
+        1 => println!("One"),
+        2..=5 => println!("Between two and five"),
+        6..=10 => println!("Between six and ten"),
+        _ => println!("Other number"),
+    }
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>39. Traits in Rust</h2>
+        <p>Traits define shared behavior that types can implement.</p>
+        <pre><code>trait Speaker {
+    fn speak(&self);
+}
+
+struct Person;
+
+impl Speaker for Person {
+    fn speak(&self) {
+        println!("Hello!");
+    }
+}
+
+fn main() {
+    let person = Person;
+    person.speak();
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>40. Generics in Rust</h2>
+        <p>Generics allow code to work with multiple data types.</p>
+        <pre><code>fn display<T: std::fmt::Display>(value: T) {
+    println!("{}", value);
+}
+
+fn main() {
+    display(100);
+    display("Hello Rust");
+    display(3.14);
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>41. Modules in Rust</h2>
+        <p>Modules organize code into separate sections.</p>
+        <pre><code>mod greetings {
+    pub fn hello() {
+        println!("Hello from module");
+    }
+}
+
+fn main() {
+    greetings::hello();
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>42. Error Handling</h2>
+        <p>Rust uses Result, Option, and the ? operator for error handling.</p>
+        <pre><code>use std::fs;
+
+fn main() {
+    let result = fs::read_to_string("hello.txt");
+
+    match result {
+        Ok(content) => println!("{}", content),
+        Err(error) => println!("Error: {}", error),
+    }
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>43. Closures</h2>
+        <p>Closures are anonymous functions that can capture values.</p>
+        <pre><code>fn main() {
+    let add = |a: i32, b: i32| a + b;
+
+    println!("{}", add(10, 20));
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>44. Iterators</h2>
+        <p>Iterators process collections of values.</p>
+        <pre><code>fn main() {
+    let numbers = vec![10, 20, 30];
+
+    for number in numbers.iter() {
+        println!("{}", number);
+    }
+}</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>45. Cargo Package Manager</h2>
+        <p>Cargo is Rust's build system and package manager.</p>
+        <p>Create a new project:</p>
+        <pre><code>cargo new my_project</code></pre>
+        <p>Move into the project:</p>
+        <pre><code>cd my_project</code></pre>
+        <p>Run the project:</p>
+        <pre><code>cargo run</code></pre>
+        <p>Build the project:</p>
+        <pre><code>cargo build</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>46. Testing in Rust</h2>
+        <p>Rust includes built-in support for unit testing.</p>
+        <pre><code>fn add(a: i32, b: i32) -> i32 {
+    a + b
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn test_add() {
+        assert_eq!(add(2, 3), 5);
+    }
+}</code></pre>
+        <p>Run tests using:</p>
+        <pre><code>cargo test</code></pre>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>47. Practice Exercises</h2>
+        <ol>
+            <li>Print your name using Rust.</li>
+            <li>Create variables for your name and age.</li>
+            <li>Add two numbers using a function.</li>
+            <li>Check whether a number is even or odd.</li>
+            <li>Print numbers from 1 to 20.</li>
+            <li>Create an array of five numbers.</li>
+            <li>Create a vector of programming languages.</li>
+            <li>Build a struct for student details.</li>
+            <li>Practice ownership and borrowing.</li>
+            <li>Write a program using match.</li>
+            <li>Create a simple calculator.</li>
+        </ol>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>48. Advantages of Rust</h2>
+        <ul>
+            <li>Excellent memory safety features.</li>
+            <li>High performance.</li>
+            <li>No garbage collector required.</li>
+            <li>Strong type system.</li>
+            <li>Useful concurrency support.</li>
+            <li>Modern development tools.</li>
+        </ul>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>49. Disadvantages of Rust</h2>
+        <ul>
+            <li>Ownership and borrowing can be difficult for beginners.</li>
+            <li>Compilation can take time in larger projects.</li>
+            <li>Some advanced concepts require practice.</li>
+            <li>Its learning curve can be steeper than some languages.</li>
+        </ul>
+    </div>
+
+    <div class="tutorial-section">
+        <h2>50. Conclusion</h2>
+        <p>
+            Rust is a powerful programming language designed for
+            performance and memory safety. Learning variables,
+            functions, ownership, borrowing, structs, enums, traits,
+            and error handling will help you build a strong foundation.
+        </p>
+        <p>Keep practicing and start creating your own Rust projects!</p>
+    </div>
+
+    <div style="text-align:center; margin-top:40px;">
+        <a href="languages.html" class="back-home">← BACK TO LANGUAGES</a>
+        <a href="1.html" class="back-home">HOME</a>
+    </div>
+
+</main>
+
+</body>
+</html>
+
